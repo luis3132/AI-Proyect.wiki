@@ -4,3 +4,8 @@ El proyecto se centra en la aplicación de algoritmos para predecir qué países
 
 ## Archivos importantes
 * [Link del Dataset](https://www.kaggle.com/datasets/saddammansury/olympic-data-set?select=dataset_olympics.csv)
+
+## Autores
+* Luis Andres Gonzalez Corzo
+* Santiago Gelvez Gonzalez
+* Daniel Feipe Ballesteros Vesga
