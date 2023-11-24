@@ -4,6 +4,9 @@ El proyecto se centra en la aplicación de algoritmos para predecir qué países
 
 ## Archivos importantes
 * [Link del Dataset](https://www.kaggle.com/datasets/saddammansury/olympic-data-set?select=dataset_olympics.csv)
+* [NoteBook](https://github.com/luis3132/AI-Proyect/blob/main/OlympicsIA2.ipynb)
+* [Diapositivas](XD.com)
+* [Video Breve](pornhub.com)
 
 ## Autores
 * Luis Andres Gonzalez Corzo
