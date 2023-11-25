@@ -7,6 +7,7 @@ El proyecto se centra en la aplicación de algoritmos para predecir qué países
 * [NoteBook](https://github.com/luis3132/AI-Proyect/blob/main/OlympicsIA2.ipynb)
 * [Diapositivas](XD.com)
 * [Video Breve](pornhub.com)
+* [Banner](https://raw.githubusercontent.com/luis3132/AI-Proyect/main/banner.png)
 
 ## Autores
 * Luis Andres Gonzalez Corzo
