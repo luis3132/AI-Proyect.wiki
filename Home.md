@@ -10,6 +10,6 @@ El proyecto se centra en la aplicación de algoritmos para predecir qué países
 * [Banner](https://raw.githubusercontent.com/luis3132/AI-Proyect/main/banner.png)
 
 ## Autores
-* Luis Andres Gonzalez Corzo
-* Santiago Gelvez Gonzalez
-* Daniel Feipe Ballesteros Vesga
+* Luis Andres Gonzalez Corzo     - 2201493
+* Santiago Gelvez Gonzalez       - 2202046
+* Daniel Feipe Ballesteros Vesga - 2182786
