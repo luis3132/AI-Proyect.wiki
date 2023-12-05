@@ -9,8 +9,8 @@ El proyecto se centra en la aplicación de algoritmos para predecir qué países
 ## Archivos importantes
 * [Link del Dataset](https://www.kaggle.com/datasets/saddammansury/olympic-data-set?select=dataset_olympics.csv)
 * [NoteBook](https://github.com/luis3132/AI-Proyect/blob/main/OlympicsIA2.ipynb)
-* [Diapositivas](XD.com)
-* [Video Breve](pornhub.com)
+* [Diapositivas](https://github.com/luis3132/AI-Proyect/blob/main/Olimpiadas.pdf)
+* [Video Breve](https://youtu.be/_cRrAUJXePw)
 * [Banner](https://raw.githubusercontent.com/luis3132/AI-Proyect/main/banner.png)
 
 ## Autores
